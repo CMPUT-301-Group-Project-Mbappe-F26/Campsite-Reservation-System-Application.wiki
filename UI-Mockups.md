@@ -1,3 +1,5 @@
+## UI Mockups
+
 Here are the list of UI mockups for our campsite reservation application:
 
 <img width="440" height="912" alt="A01-onboarding-join-a-draw" src="https://github.com/user-attachments/assets/077af135-2eae-40c5-a5de-c7cb42cfdb3b" />
@@ -70,3 +72,17 @@ Here are the list of UI mockups for our campsite reservation application:
 <img width="440" height="912" alt="I06-browse-images" src="https://github.com/user-attachments/assets/d29dc472-4782-4eac-bb40-dddc67928e0d" />
 <img width="440" height="912" alt="I07-notification-logs" src="https://github.com/user-attachments/assets/00826444-7bf3-4e2b-ac39-463a4d2ad61f" />
 <img width="440" height="912" alt="I08-message-logs" src="https://github.com/user-attachments/assets/48592299-0053-46c9-9217-e353a6ee4eaf" />
+
+## Storyboard Sequences
+
+Here are the corresponding storyboard sequences:
+
+<img width="1490" height="688" alt="CMPUT 301 Group Project Storyboard (Login) drawio" src="https://github.com/user-attachments/assets/ed6d4b77-d4f2-4079-9380-b87e62d74579" />
+<img width="1010" height="558" alt="CMPUT 301 Group Project Storyboard (Searching) drawio" src="https://github.com/user-attachments/assets/4b5b6429-5c2e-46ac-9cf7-ae97749cf4f7" />
+<img width="770" height="208" alt="CMPUT 301 Group Project Storyboard (Notifications) drawio" src="https://github.com/user-attachments/assets/179c99d6-d1bd-4a90-ba20-bbb4facb8860" />
+<img width="1010" height="208" alt="CMPUT 301 Group Project Storyboard (Waiting List) drawio" src="https://github.com/user-attachments/assets/8ccd7f68-d33c-4cdc-b1b2-5f4aead0cca6" />
+<img width="1490" height="207" alt="CMPUT 301 Group Project Storyboard (New Campsite) drawio" src="https://github.com/user-attachments/assets/6c39f769-5411-4220-91ca-3e1d5f51f265" />
+<img width="1010" height="209" alt="CMPUT 301 Group Project Storyboard (Edit Campsite) drawio" src="https://github.com/user-attachments/assets/941c1fc4-9055-4a02-9534-060821dd4317" />
+<img width="530" height="207" alt="CMPUT 301 Group Project Storyboard (New Lottery) drawio" src="https://github.com/user-attachments/assets/66501d7e-939e-40cf-8dc1-a409e9379b77" />
+<img width="530" height="207" alt="CMPUT 301 Group Project Storyboard (Edit Lottery) drawio" src="https://github.com/user-attachments/assets/3f288c8c-90dc-4146-8790-fe221b8f94af" />
+<img width="530" height="207" alt="CMPUT 301 Group Project Storyboard (Notify Entrants) drawio" src="https://github.com/user-attachments/assets/c7db0881-66c5-4432-be4b-ae9c95eee494" />
