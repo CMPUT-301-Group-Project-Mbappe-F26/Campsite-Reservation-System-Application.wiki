@@ -1,1 +1,1 @@
-<img width="1701" height="2200" alt="Camp-Lottery-CRC-Cards drawio (1)" src="https://github.com/user-attachments/assets/92891942-54a2-4083-b167-af0782591ce4" />
+<img width="851" height="2200" alt="Camp-Lottery-CRC-Cards drawio" src="https://github.com/user-attachments/assets/e57e3f71-6950-49c1-95df-00d70ef03bc9" />
