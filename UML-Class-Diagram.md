@@ -5,4 +5,4 @@ Class diagram for the Campsite Reservation System. It covers every class from ou
 - «role» boxes (Entrant, CampsiteOwner, Admin) are a User with flags set, not separate classes.
 - Dashed «planned» classes (Rating, Message) are designed but not built yet.
 
-[Open the editable diagram in draw.io](https://drive.google.com/file/d/147b6bVH_2B_pcX2snBjnjWIf0EGMHaq3/view?ts=6aed29a6)
+[Open the editable diagram in draw.io](https://app.diagrams.net/#G147b6bVH_2B_pcX2snBjnjWIf0EGMHaq3#%7B%22pageId%22%3A%22NiVONQDfb89Rzb1eAaF7%22%7D)
