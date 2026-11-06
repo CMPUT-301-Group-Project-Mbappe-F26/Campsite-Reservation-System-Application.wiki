@@ -1,0 +1,637 @@
+<mxfile host="app.diagrams.net" agent="Codex" pages="15">
+  <diagram id="storyboard-1" name="01 - Login">
+    <mxGraphModel dx="1557" dy="845" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="780" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" value="Logging in via email and password or Google, or creating a new account and setting notification permissions." vertex="1">
+          <mxGeometry height="120" width="160" x="10" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="welcome" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/ead0b8af-b919-4167-b2e1-e58915857bef;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="180" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="login" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/d987c548-a44e-441e-8f8c-de9cb2f4b84a;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="430" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="error" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/90855abd-0f34-4dd9-94b2-8ba172150bcc;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="680" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="reset" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/9372f421-97e9-4eb1-a928-d9bfd5ff54e1;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="930" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="signup" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/caacb493-02b7-4977-9f36-123a35624f1c;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="430" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="verify" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/62a191e4-9e57-40db-bd03-58f848584d80;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="680" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="profile" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/1ac82f9b-0750-459e-9109-b0065fdd6647;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="930" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="notify" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/a6468418-eb05-4555-a4b2-ce82ee455d56;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="1180" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="permission" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/48cb77ef-4d95-4845-b150-4dba451dccc5;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="1430" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="google" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/e1748841-4eb2-4859-a893-6d960ab9d832;" value="" vertex="1">
+          <mxGeometry height="207" width="100" x="430" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="welcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="login" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="error" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="error" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="reset" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="welcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="signup" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" edge="1" parent="1" source="signup" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="verify" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" edge="1" parent="1" source="verify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="profile" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" edge="1" parent="1" source="profile" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="notify" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" edge="1" parent="1" source="notify" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="permission" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" edge="1" parent="1" source="welcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="google" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Regular login" vertex="1">
+          <mxGeometry height="40" width="120" x="295" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Creating account" vertex="1">
+          <mxGeometry height="40" width="125" x="290" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="label-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Continue with Google" vertex="1">
+          <mxGeometry height="45" width="135" x="285" y="600" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-2" name="02 - Searching">
+    <mxGraphModel dx="1504" dy="647" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="690" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" value="Searching for campsites with filters or by scanning a campsite QR code." vertex="1">
+          <mxGeometry height="100" width="155" x="10" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="discover" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/5a1e95ea-e92e-4d46-b626-aa0dd29dc8e6;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="180" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="filters" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/0d327eb4-eab9-42a0-810a-be8513d6cd7f;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="430" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="results" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/70f6aecc-6cdd-4248-a790-44cbbf4f7fe6;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="700" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="map" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/c9605f4c-b9e3-4d21-ada1-e955ca02912b;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="970" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="scan" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/091817b2-94ea-4fee-b90e-d1e6cdce69c4;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="430" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="details" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/2cff89b5-8710-4c40-9fd7-fedb536a2f08;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="700" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="more" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/b2f08246-30db-4548-8492-1025757fa14d;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="970" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="discover" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="filters" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="filters" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="results" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="results" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="map" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="discover" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="scan" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" edge="1" parent="1" source="scan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="details" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" edge="1" parent="1" source="details" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="more" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Filtered search" vertex="1">
+          <mxGeometry height="40" width="120" x="300" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="QR code scan" vertex="1">
+          <mxGeometry height="40" width="110" x="305" y="520" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-3" name="03 - Notifications">
+    <mxGraphModel dx="934" dy="507" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="930" pageHeight="360" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" value="Opening a winning lottery notification and going to the campsite reservation screen." vertex="1">
+          <mxGeometry height="100" width="155" x="10" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lock" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/e38cf55f-d2e9-4071-8b5c-7fd4f6666fa3;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="180" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="inbox" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/26776ce1-f11e-4563-9c81-be0823bde85c;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="430" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="won" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/4633c2ac-e666-4e45-8b98-9f7fb3052d26;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="690" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="lock" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="inbox" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="inbox" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="won" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="App notifications" vertex="1">
+          <mxGeometry height="40" width="120" x="300" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Open winning campsite" vertex="1">
+          <mxGeometry height="45" width="130" x="550" y="135" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-4" name="04 - Waiting List">
+    <mxGraphModel dx="1074" dy="583" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="360" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" value="Joining a lottery waiting list and leaving it later." vertex="1">
+          <mxGeometry height="90" width="155" x="10" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="join" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/2e6f6c5a-4a4c-4e3f-96e2-c3bca95301c5;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="180" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="joined" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/62383016-a0c3-4b2f-ae69-cc61d93855e1;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="430" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="lotteries" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/9057cfb0-0a4a-4752-9733-816244346df4;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="680" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="leave" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/7ad3a1e7-363e-4481-8382-97e3cb40b264;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="930" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="join" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="joined" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="joined" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="lotteries" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="lotteries" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="leave" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Join lottery" vertex="1">
+          <mxGeometry height="40" width="110" x="300" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="View joined lotteries" vertex="1">
+          <mxGeometry height="45" width="125" x="540" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="label-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Leave lottery" vertex="1">
+          <mxGeometry height="40" width="105" x="805" y="145" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-5" name="05 - New Campsite">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="350" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" value="Registering a new campsite as a campsite owner." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="10" y="130" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dashboard" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/44686d90-fcf5-406f-945a-17a7e3804278;" vertex="1" parent="1">
+          <mxGeometry x="190" y="60" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="basics" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/9508fdd9-b3e9-4b61-a356-7cd3be3f62b2;" vertex="1" parent="1">
+          <mxGeometry x="440" y="60" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="location" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/a181b08d-f47a-4b37-876d-2885a7aaac86;" vertex="1" parent="1">
+          <mxGeometry x="690" y="60" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="photos" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/d5eb4c4f-6cc5-4a10-b768-d2ed0bfb31e1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="60" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="availability" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/e90fbddf-165e-44c5-9f17-c44dcc47f224;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="60" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="published" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/f4737956-24a4-4cc9-ab87-efb0be394ac1;" vertex="1" parent="1">
+          <mxGeometry x="1440" y="60" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="dashboard" target="basics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="basics" target="location">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="location" target="photos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="photos" target="availability">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="availability" target="published">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-6" name="06 - Owner Reservation Rejection">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="360" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" value="Rejecting an entrant&#39;s reservation and contacting them about the reason and next steps." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="10" y="125" width="160" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="reservations" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/4d38df77-cd4f-4510-b1c2-d28759538dfc;" vertex="1" parent="1">
+          <mxGeometry x="180" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="detail" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/06ec3e29-7ecc-4153-9f04-80505e5d5909;" vertex="1" parent="1">
+          <mxGeometry x="430" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="reject" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/ee98f8d8-970d-4ded-89dc-3e0a649f729e;" vertex="1" parent="1">
+          <mxGeometry x="680" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="messages" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/a4b06ab6-306f-4b51-843e-ae2b435ddcbc;" vertex="1" parent="1">
+          <mxGeometry x="930" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="reservations" target="detail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="detail" target="reject">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="reject" target="messages">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-7" name="07 - New Lottery">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="680" pageHeight="360" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" value="Creating a new lottery for a campsite." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="10" y="135" width="155" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="create" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/317b805e-fb19-4401-b2ef-c41f75a77714;" vertex="1" parent="1">
+          <mxGeometry x="210" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="entrants" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/d7b4c038-e5ca-4159-9f74-20fab6fbd352;" vertex="1" parent="1">
+          <mxGeometry x="470" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="create" target="entrants">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-8" name="08 - Edit Lottery">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="680" pageHeight="360" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" value="Editing an existing campsite lottery." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="10" y="135" width="155" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="edit" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/7679861c-6077-4dda-ae74-47f242b49669;" vertex="1" parent="1">
+          <mxGeometry x="210" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="results" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/5bb16216-4e7b-4a84-958d-6938ebc9f405;" vertex="1" parent="1">
+          <mxGeometry x="470" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="edit" target="results">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-9" name="09 - Notify Entrants">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="680" pageHeight="360" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" value="Sending a notification to entrants in a selected lottery." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="10" y="125" width="155" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="compose" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/5ae11f87-f4df-40c5-95ef-5209ba065625;" vertex="1" parent="1">
+          <mxGeometry x="210" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="sent" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/10b5efef-0bb7-4a96-9cdf-a04f42e62510;" vertex="1" parent="1">
+          <mxGeometry x="470" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="compose" target="sent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-10" name="10 - First-time Onboarding">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="360" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" value="First-time onboarding before the existing login sequence." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="10" y="125" width="155" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="join" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/077af135-2eae-40c5-a5de-c7cb42cfdb3b;" vertex="1" parent="1">
+          <mxGeometry x="190" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="fair" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/2eab478d-8c86-4340-aa39-f6499adb06ed;" vertex="1" parent="1">
+          <mxGeometry x="450" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="reserve" value="" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/cd30c010-f9bf-4b1c-a834-79778e8deb9c;" vertex="1" parent="1">
+          <mxGeometry x="710" y="65" width="110" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="join" target="fair">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1" source="fair" target="reserve">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" value="Swipe / Next" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="315" y="145" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" value="Swipe / Next" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="575" y="145" width="120" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-11" name="11 - Winner Reservation and Decline">
+    <mxGraphModel dx="1448" dy="623" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="670" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" value="Reserving a campsite after winning, or declining the spot." vertex="1">
+          <mxGeometry height="90" width="155" x="10" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="choose" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/e18bb2d5-ecfa-4d91-ba0f-9abde7644242;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="180" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dates" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/5eb358c0-20c7-434b-9116-8b77dd2f415b;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="430" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="confirm" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/ad38aa85-83a5-45f2-bab9-97698208095b;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="680" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="success" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/b5dfa63f-e788-4e43-b5e6-b73f4180a79e;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="930" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="decline" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/4c2eefc3-b497-44e9-8b62-c1a8ffd209f9;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="680" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="choose" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="dates" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="dates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="confirm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="confirm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="success" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="dates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="decline" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Choose campsite" vertex="1">
+          <mxGeometry height="40" width="120" x="300" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Choose dates" vertex="1">
+          <mxGeometry height="40" width="110" x="555" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="label-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Agree and confirm" vertex="1">
+          <mxGeometry height="45" width="120" x="800" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="label-4" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Dates do not work" vertex="1">
+          <mxGeometry height="45" width="125" x="540" y="465" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-12" name="12 - Trips, Cancellation and Rating">
+    <mxGraphModel dx="1459" dy="792" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" value="Viewing trips, cancelling a reservation, or rating a past stay." vertex="1">
+          <mxGeometry height="100" width="155" x="10" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="trips" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/0122932e-de37-44cc-bf35-65c2b6eaaea1;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="180" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="details" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/713ae739-f5d7-41bc-a9f4-83e09e64199e;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="430" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cancel" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/54fc6365-77bf-4a13-b429-996b48e7332a;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="680" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cancelled" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/128d44b6-31cc-41c4-9ac6-3b3b6a9d0d3c;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="930" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="past" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/9439966f-08b3-41f5-b066-c90d85bdfc75;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="430" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="rate" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/83ba70a5-43b4-4492-89a4-57d41f09232e;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="680" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="trips" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="details" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="details" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="cancel" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="cancel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="cancelled" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="trips" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="past" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" edge="1" parent="1" source="past" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="rate" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Upcoming trip" vertex="1">
+          <mxGeometry height="40" width="120" x="480" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Cancel reservation" vertex="1">
+          <mxGeometry height="45" width="120" x="550" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="label-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Confirm cancellation" vertex="1">
+          <mxGeometry height="45" width="130" x="800" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="label-4" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Past trips" vertex="1">
+          <mxGeometry height="40" width="100" x="480" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="label-5" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Rate stay" vertex="1">
+          <mxGeometry height="40" width="100" x="555" y="640" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-13" name="13 - Profile and Settings">
+    <mxGraphModel dx="1531" dy="831" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1010" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" value="Managing profile information, settings, policies, or profile deletion." vertex="1">
+          <mxGeometry height="105" width="155" x="10" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="profile" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/f0634393-0195-4353-97e0-8a40a45752d0;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="180" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="personal" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/68f57fba-4644-4b6f-a4c5-20b985c6450f;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="440" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="settings" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/2e118e83-ec10-4013-9f65-ae3299d6d50e;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="440" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="delete" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/d864a102-399e-492f-b436-507cc495bd61;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="710" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="policy" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/bbfc056b-5c7a-4a9b-ae7b-70e7b760f816;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="440" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="profile" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="personal" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="profile" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="settings" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="settings" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="delete" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="profile" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="policy" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Personal info" vertex="1">
+          <mxGeometry height="40" width="110" x="330" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Settings" vertex="1">
+          <mxGeometry height="40" width="90" x="320" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="label-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Delete profile" vertex="1">
+          <mxGeometry height="40" width="110" x="575" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="label-4" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Policy &amp; guidelines" vertex="1">
+          <mxGeometry height="45" width="130" x="320" y="650" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-14" name="14 - Manage Existing Campsite">
+    <mxGraphModel dx="1229" dy="667" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="780" pageHeight="680" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" value="Managing the details and availability of an existing campsite." vertex="1">
+          <mxGeometry height="95" width="155" x="10" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="overview" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/759374cb-d3a5-4f9a-ab91-ff719c077118;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="180" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="edit" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/d280ff92-a6c9-47e2-b75a-56f3e6b29633;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="480" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="availability" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/876a0ee9-9e67-4a09-8230-30b1344af910;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="480" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="overview" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="edit" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="overview" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;" target="availability" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Edit details" vertex="1">
+          <mxGeometry height="40" width="100" x="335" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="label-2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#111111;" value="Availability" vertex="1">
+          <mxGeometry height="40" width="100" x="335" y="550" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="storyboard-15" name="15 - Admin Moderation and Audit">
+    <mxGraphModel dx="1698" dy="922" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="960" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="description" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontColor=#111111;" value="Admin moderation and audit tools." vertex="1">
+          <mxGeometry height="80" width="180" x="515" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/f6a30422-700f-4f18-87a4-66b756d4ea67;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="695" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="campsites" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/e75bce58-268e-4b9b-a2be-d497291dabb2;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="110" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="profiles" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/ba72ca74-9ff3-4be1-ba6d-3f9fbe177401;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="390" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="images" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/d29dc472-4782-4eac-bb40-dddc67928e0d;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="695" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="notifications" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/00826444-7bf3-4e2b-ac39-463a4d2ad61f;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="965" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="messages" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/48592299-0053-46c9-9217-e353a6ee4eaf;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="1290" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="removeCamp" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/32629f2e-49c5-4cfd-82ad-59f92e111950;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="110" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="removeOwner" parent="1" style="shape=image;html=1;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=https://github.com/user-attachments/assets/a326173c-e5b7-4cdc-ad33-78dd17dbbb81;" value="" vertex="1">
+          <mxGeometry height="228" width="110" x="390" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-campsites" edge="1" parent="1" source="admin" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;fontSize=16;labelBackgroundColor=#ffffff;" target="campsites" value="Campsites">
+          <mxGeometry relative="1" x="0.0749" y="-27" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-profiles" edge="1" parent="1" source="admin" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;fontSize=16;labelBackgroundColor=#ffffff;" target="profiles" value="Profiles">
+          <mxGeometry relative="1" x="0.143" y="-33" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-images" edge="1" parent="1" source="admin" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;fontSize=16;labelBackgroundColor=#ffffff;" target="images" value="Images">
+          <mxGeometry relative="1" x="0.1667" y="-30" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-notifications" edge="1" parent="1" source="admin" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;fontSize=16;labelBackgroundColor=#ffffff;" target="notifications" value="Notification logs">
+          <mxGeometry relative="1" x="0.2516" y="59" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-messages" edge="1" parent="1" source="admin" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;fontSize=16;labelBackgroundColor=#ffffff;" target="messages" value="Message logs">
+          <mxGeometry relative="1" x="-0.0221" y="29" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-remove-camp" edge="1" parent="1" source="campsites" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;fontSize=16;labelBackgroundColor=#ffffff;" target="removeCamp" value="Remove campsite">
+          <mxGeometry relative="1" x="0.0196" y="75" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-remove-owner" edge="1" parent="1" source="profiles" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=2;fontSize=16;labelBackgroundColor=#ffffff;" target="removeOwner" value="Remove owner">
+          <mxGeometry relative="1" x="0.0164" y="75" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
