@@ -6,3 +6,4 @@ Class diagram for the Campsite Reservation System. It covers every class from ou
 - Dashed «planned» classes (Rating, Message) are designed but not built yet.
 
 [Open the editable diagram in draw.io](https://app.diagrams.net/#G147b6bVH_2B_pcX2snBjnjWIf0EGMHaq3#%7B%22pageId%22%3A%22NiVONQDfb89Rzb1eAaF7%22%7D)
+<img width="2441" height="1672" alt="MBAPPE_UML drawio (1)" src="https://github.com/user-attachments/assets/bd6b143a-5fa1-492b-aef4-f5080a2b94b3" />
