@@ -21,6 +21,8 @@ Due to midterms season everyone had different schedules. For the sake of pacing 
 
 Team members available the earliest were assigned core identities, setting up the most primitive version of the app. These team members were Abhishek, Robin, and Kavin who respectively wrote the UI/basic pages of the app, lottery creation, and reservation creation, finishing it from Friday to Monday to ensure that Siddh, Hasan, and Ritesh could have a week. These team members were very busy and could not just crank out all their issues in three days so they were assigned the functional identiies, which were the least dependent group of tasks. These team members coordinated (in the meeting) who got which tasks based off their schedule. The busiest would get the least dependent functional identities. It is important to note that although they have assigned three day bursts these were plans for an ideal scenario but due to the low dependencies of their work, the timeline was very flexible.
 
+Additionally, the members working on functional identities were also responsible for updating the CRC cards, the UML, and the storyboard sequences since these tasks are fully asynchronous. To make sure the workload even, members who worked on core identities supported the functional identities team by choosing one of their issues to complete. 
+
 
 Examples of coordination:
 <img width="1196" height="324" alt="Screenshot 2026-11-06 131332" src="https://github.com/user-attachments/assets/4b7839a9-d4e1-45cf-a176-5123e037f0d6" />
