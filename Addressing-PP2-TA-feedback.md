@@ -1,1 +1,6 @@
-- 
+- README.md completed for the current stage of the project.
+- LICENSE file added.
+- UI mockups and storyboards were separated and updated to match the current code and future plans.
+- Lottery mechanisms and lottery redraw were implemented in the code; automatic redrawing of the entrant after a decline will be implemented in the future.
+- Passwordless sign-in is a feature called guest sign-in, implemented in the code as well as in the CRC cards.
+- US 02.12.01: CampsiteOwner can only initiate the conversation; the entrant is able to communicate after that. Two-way communication happens after the first initiation by the CampsiteOwner.
