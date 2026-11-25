@@ -107,3 +107,19 @@
 * Need to make decisions regarding message UI; in particular, should a user see all DMs in one section, or should it be separated based on the campsite the owner corresponds to
 * Move all team meetings into one wiki page
 * Due date for Project Part 4 is November 30th
+
+## Date: November 25, 2026
+* UI for wow factor may be a bad idea because it would have to be very innovative (AI can be very good at making UI, so we would have to make something more unique)
+* Can introduce replies/threads to specific messages for message wow factor
+* Map wow factor would require showing some radius (which the user can change) around where the user is and which campsites are available within that radius
+* For radius, use a built-in map instead of using Google maps
+* Need to be able to set up within 90 seconds for demo
+* May want to write some sort of script going through the most important user stories to show
+* Everyone should have a general idea of the app and its implementation for the questioning period of the demo
+* Update the UML, mockups, and sequence diagrams in case some new classes/functions have been introduced since part 3; updates are only necessary for major changes, but minor changes (such as text) do not need to be accounted for
+* Include tests/kdocs
+* Demo should be focused on trying to sell the app to potential customers; backend implementation (such as Firebase) does not need to be discussed
+* Everyone needs to have some sort of role in the demo; not everyone needs to talk, as long as everyone is doing something meaningful to the demo
+* Speaker should be centred in the stage
+* Do some testing to ensure all functionalities are implemented correctly
+
