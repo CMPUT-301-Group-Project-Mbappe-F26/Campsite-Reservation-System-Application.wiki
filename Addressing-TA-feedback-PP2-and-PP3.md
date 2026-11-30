@@ -10,7 +10,6 @@
 ## Addressing TA Feedback PP3
 
 - google-services.json is added to .gitignore file, and all requirements are met.
-- GitHub workflow implemented as per TAs request.
 - UML diagram fully updated and public edit link removed.
 - Code Documentation KDoc updated to meet requirements on all files.
 - Sprint planning updated.
