@@ -75,12 +75,19 @@ Organization largely stayed the same, with each team member being assigned tasks
 There was one in person meeting where we established the member assignments as well as task grouping. Throughout the lifetime of this project, our group consistently demonstrated good teamwork by helping others, self-assigning work, and making sure our work was clean visually and technically. No member was afraid to say who implemented a faulty module or design choice which allowed us to hone in on the teams objectives. This has been possible because of our mutual establishment of the following team principles:
 
 F - Flexibility
+
 R - Responsibility
+
 E - Effective Communication
+
 E - Equal Opportunity
+
 C - Collaboration
+
 L - Leadership
+
 A - Accountability
+
 V - Valuable Contributions
 
 Also known as the FREECLAV principles. Due to the adherence of this teamwork philosophy our team wasted no time in creating, fixing, and testing modules and issues.
