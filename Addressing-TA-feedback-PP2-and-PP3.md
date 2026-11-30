@@ -13,4 +13,5 @@
 - GitHub workflow implemented as per TAs request.
 - UML diagram fully updated and public edit link removed.
 - Code Documentation KDoc updated to meet requirements on all files.
+- Sprint planning updated.
 
