@@ -68,6 +68,10 @@ To make sure the workload even, members who worked on core identities supported 
 
 ---
 
+## 3. Post Halfway Checkpoint Organization
+
+Organization largely stayed the same, with each team member being assigned tasks grouped together. Since most app platforms existed now because of our work in the halfway checkpoint, there were little issues between cross dependencies and therefore very little scheduling conflicts. For the sake of easy continuation, group members were assigned tasks that had relevance to tasks that they completed for the halfway checkpoint. The only real issues were related to admin tasks, which were larger in scope than what we first thought. Group members were able to assist with these tasks when needed. Coordination was mostly done online, with a few rehearsal sections for the Project Part 4 presentation.
+
 ## Examples of coordination:
 
 <img width="1196" height="324" alt="Screenshot 2026-11-06 131332" src="https://github.com/user-attachments/assets/4b7839a9-d4e1-45cf-a176-5123e037f0d6" />
